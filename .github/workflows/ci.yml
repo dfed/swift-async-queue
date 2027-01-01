@@ -275,7 +275,7 @@ jobs:
       - name: Checkout Repo
         uses: actions/checkout@v7
       - name: Link Checker
-        uses: AlexanderDokuchaev/md-dead-link-check@5b5641a92ec95d13a5b04927e0e11de5c3405298 # v1.3.0
+        uses: AlexanderDokuchaev/md-dead-link-check@1e945e50eb7cb5b54e593f7c1c4bec7da99a6c9e # v1.4.0
   lint-swift:
     name: Lint Swift
     runs-on: ubuntu-latest
